@@ -1,0 +1,36 @@
+:root {
+    --primary: #2563eb;
+    --secondary: #1e293b;
+    --light: #f8fafc;
+    --gray: #64748b;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #eef2ff, #f8fafc);
+    margin: 0;
+    padding: 0;
+    color: var(--secondary);
+}
+
+.container {
+    width: 420px;
+    margin: 50px auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+h1 {
+    text-align: center;
+    color: var(--primary);
+    margin-bottom: 5px;
+}
+
+h3 {
+    text-align: center;
+    color: var(--gray);
+    margin-bottom: 25px;
+    font-weight: normal;
+}

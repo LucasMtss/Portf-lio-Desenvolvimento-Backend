@@ -1,0 +1,41 @@
+
+
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="http://java.sun.com/jsf/html"
+      xmlns:ui="http://java.sun.com/jsf/facelets">
+
+<h:head>
+    <title>Cadastro de Usuários</title>
+    <link rel="stylesheet" type="text/css" href="_css/main.css" />
+</h:head>
+
+<h:body>
+
+<div class="container">
+
+    <h1>Cadastro de Usuário</h1>
+
+    <h:form>
+
+        <div class="campo">
+            <label>Nome:</label>
+            <h:inputText value="#{pessoa.nome}" styleClass="input" />
+        </div>
+
+        <h:commandButton value="Adicionar" action="#{pessoa.adicionar}" styleClass="botao" />
+
+    </h:form>
+
+    <h2>Lista de Usuários</h2>
+
+    <ul>
+        <ui:repeat value="#{pessoa.listaNomes}" var="nome">
+            <li>#{nome}</li>
+        </ui:repeat>
+    </ul>
+
+</div>
+
+</h:body>
+</html>

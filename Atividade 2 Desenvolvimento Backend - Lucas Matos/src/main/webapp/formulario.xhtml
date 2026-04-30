@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="http://java.sun.com/jsf/html">
+
+<h:head>
+    <title>Contato - Lucas Rodrigues</title>
+    <link rel="stylesheet" type="text/css" href="_css/main.css" />
+</h:head>
+
+<h:body>
+
+<div class="container">
+
+    <h1>Formulário de Contato</h1>
+    <h3>Lucas Rodrigues de Matos</h3>
+
+    <h:form>
+
+        <div class="campo">
+            <label>Nome:</label>
+            <h:inputText value="#{contatoBean.nome}" styleClass="input" />
+        </div>
+
+        <div class="campo">
+            <label>Sobrenome:</label>
+            <h:inputText value="#{contatoBean.sobrenome}" styleClass="input" />
+        </div>
+
+        <div class="campo">
+            <label>Telefone:</label>
+            <h:inputText value="#{contatoBean.telefone}" styleClass="input" />
+        </div>
+
+        <div class="campo">
+            <label>Email:</label>
+            <h:inputText value="#{contatoBean.email}" styleClass="input" />
+        </div>
+
+        <h:commandButton value="Enviar" action="#{contatoBean.enviar}" styleClass="botao" />
+
+    </h:form>
+
+    <h:panelGroup rendered="#{contatoBean.nome != null}">
+        <h2>Dados enviados:</h2>
+        <p>Nome: #{contatoBean.nome} #{contatoBean.sobrenome}</p>
+        <p>Telefone: #{contatoBean.telefone}</p>
+        <p>Email: #{contatoBean.email}</p>
+    </h:panelGroup>
+
+</div>
+
+</h:body>
+</html>
